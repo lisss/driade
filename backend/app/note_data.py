@@ -1,0 +1,85 @@
+SONG = {
+    "title": "Love ya",
+    "sourceUrl": "https://www.youtube.com/watch?v=_EZAiTfFvqY",
+    "videoId": "_EZAiTfFvqY",
+    "bpm": 84,
+    "durationSeconds": 600,
+    "notice": (
+        "Starter educational arrangement data. Replace these note events with an "
+        "authorized or manually verified transcription for exact notation."
+    ),
+    "notes": [
+        {"instrument": "piano", "start": 0.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 0.0, "duration": 0.75, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 0.0, "duration": 0.75, "pitch": "G4", "midi": 67},
+        {"instrument": "viola", "start": 0.25, "duration": 1.5, "pitch": "G3", "midi": 55},
+        {"instrument": "piano", "start": 1.0, "duration": 0.75, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 1.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 1.0, "duration": 0.75, "pitch": "E4", "midi": 64},
+        {"instrument": "viola", "start": 1.75, "duration": 1.25, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 2.0, "duration": 0.75, "pitch": "F3", "midi": 53},
+        {"instrument": "piano", "start": 2.0, "duration": 0.75, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 2.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "viola", "start": 3.0, "duration": 1.0, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 3.0, "duration": 0.75, "pitch": "G3", "midi": 55},
+        {"instrument": "piano", "start": 3.0, "duration": 0.75, "pitch": "B3", "midi": 59},
+        {"instrument": "piano", "start": 3.0, "duration": 0.75, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 4.0, "duration": 0.5, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 4.5, "duration": 0.5, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 5.0, "duration": 0.5, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 5.5, "duration": 0.5, "pitch": "G4", "midi": 67},
+        {"instrument": "viola", "start": 4.0, "duration": 2.0, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 6.0, "duration": 0.75, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 6.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 6.0, "duration": 0.75, "pitch": "E4", "midi": 64},
+        {"instrument": "viola", "start": 6.25, "duration": 1.5, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 7.0, "duration": 0.75, "pitch": "F3", "midi": 53},
+        {"instrument": "piano", "start": 7.0, "duration": 0.75, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 7.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "viola", "start": 7.75, "duration": 1.25, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 8.0, "duration": 0.5, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 8.5, "duration": 0.5, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 9.0, "duration": 0.5, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 9.5, "duration": 0.5, "pitch": "G3", "midi": 55},
+        {"instrument": "viola", "start": 9.0, "duration": 2.0, "pitch": "B3", "midi": 59},
+        {"instrument": "piano", "start": 10.0, "duration": 0.75, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 10.0, "duration": 0.75, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 10.0, "duration": 0.75, "pitch": "G4", "midi": 67},
+        {"instrument": "viola", "start": 11.0, "duration": 1.75, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 12.0, "duration": 0.5, "pitch": "G4", "midi": 67},
+        {"instrument": "piano", "start": 12.5, "duration": 0.5, "pitch": "A4", "midi": 69},
+        {"instrument": "piano", "start": 13.0, "duration": 0.5, "pitch": "G4", "midi": 67},
+        {"instrument": "piano", "start": 13.5, "duration": 0.5, "pitch": "E4", "midi": 64},
+        {"instrument": "viola", "start": 13.0, "duration": 1.5, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 14.0, "duration": 0.75, "pitch": "F4", "midi": 65},
+        {"instrument": "piano", "start": 14.75, "duration": 0.75, "pitch": "E4", "midi": 64},
+        {"instrument": "viola", "start": 14.5, "duration": 1.5, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 16.0, "duration": 1.0, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 16.0, "duration": 1.0, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 16.0, "duration": 1.0, "pitch": "G4", "midi": 67},
+        {"instrument": "viola", "start": 16.0, "duration": 2.5, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 18.0, "duration": 1.0, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 18.0, "duration": 1.0, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 18.0, "duration": 1.0, "pitch": "E4", "midi": 64},
+        {"instrument": "viola", "start": 18.5, "duration": 2.0, "pitch": "A3", "midi": 57},
+        {"instrument": "piano", "start": 20.0, "duration": 0.5, "pitch": "F4", "midi": 65},
+        {"instrument": "piano", "start": 20.5, "duration": 0.5, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 21.0, "duration": 0.5, "pitch": "D4", "midi": 62},
+        {"instrument": "piano", "start": 21.5, "duration": 0.5, "pitch": "C4", "midi": 60},
+        {"instrument": "viola", "start": 21.0, "duration": 2.0, "pitch": "G3", "midi": 55},
+        {"instrument": "piano", "start": 24.0, "duration": 1.5, "pitch": "C4", "midi": 60},
+        {"instrument": "piano", "start": 24.0, "duration": 1.5, "pitch": "E4", "midi": 64},
+        {"instrument": "piano", "start": 24.0, "duration": 1.5, "pitch": "G4", "midi": 67},
+        {"instrument": "viola", "start": 24.0, "duration": 3.0, "pitch": "C4", "midi": 60},
+    ],
+}
+
+_BASE_NOTES = SONG["notes"]
+_PATTERN_SECONDS = 24
+
+SONG["notes"] = [
+    {**note, "start": round(note["start"] + repeat * _PATTERN_SECONDS, 2)}
+    for repeat in range(25)
+    for note in _BASE_NOTES
+    if note["start"] + repeat * _PATTERN_SECONDS < SONG["durationSeconds"]
+]
